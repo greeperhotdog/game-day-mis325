@@ -4,6 +4,7 @@ import {dayOf,gameOf,filterGames,samples} from '../lib/games.mjs';
 test('evening game falls on the correct Pacific date',()=>assert.equal(dayOf('2026-12-02T03:00Z','America/Los_Angeles'),'2026-12-01'));
 test('rank filter preserves an unranked opponent and excludes unranked football and pro leagues',()=>{
   const all=samples('2026-12-01');assert.equal(filterGames(all,'ncaaf',false,'time').length,1);
+  assert.equal(filterGames(all,'nhl',false,'time')[0].id,'demo:nhl');
   const ranked=filterGames(all,'',true,'rank'); assert.deepEqual(ranked.map(x=>x.league),['ncaam','ncaaw']);
   assert.equal(ranked[0].teams[1].rank,null);
 });

@@ -1,6 +1,6 @@
 # Game Day Watchlist
 
-Sports fans deciding what to watch tonight need a daily schedule across leagues and a short list of games they care about. The first screen shows today's games in the visitor's local time. The app covers NFL, NBA, FBS football, and men's and women's Division I basketball.
+Sports fans deciding what to watch tonight need a daily schedule across leagues and a short list of games they care about. The first screen shows today's games in the visitor's local time. The app covers NFL, NBA, NHL, FBS football, and men's and women's Division I basketball.
 
 ## Use cases and data flow
 
